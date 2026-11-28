@@ -1,0 +1,33 @@
+{
+  "status": "cached",
+  "ok": true,
+  "reference_date": "2026-11-28",
+  "window_days": 7,
+  "unit": "percent",
+  "min_per_window_for_shift": 2,
+  "method": "Latest poll of each institute inside the window counts once. mean = simple mean over the last 7 days; shift_pp = mean(last 7 days) - mean(the 7 days before), only if both windows hold at least 2 values, otherwise null. A missing value is not zero.",
+  "disclaimer_i18n": {
+    "ru": "Агрегация публичных опросов. Не рекомендация, не прогноз, не призыв.",
+    "de": "Aggregation öffentlicher Umfragen. Keine Empfehlung, keine Prognose, kein Aufruf.",
+    "en": "Aggregation of public polls. Not a recommendation, not a forecast, not a call to action."
+  },
+  "attribution": "Daten von dawum.de (Open Database License (ODbL)); https://dawum.de, Lizenz: https://opendatacommons.org/licenses/odbl/1-0/",
+  "cards": [
+    { "party": "AfD", "days": 7, "n": 3, "min": 26, "max": 28, "mean": 27.33, "mean_previous": 28.5, "n_previous": 2, "shift_pp": -1.17,
+      "sources": [
+        { "institute": "Forschungsgruppe Wahlen", "date": "2026-11-27", "value": 28 },
+        { "institute": "Forsa", "date": "2026-11-24", "value": 26 },
+        { "institute": "INSA", "date": "2026-11-24", "value": 28 } ] },
+    { "party": "CDU/CSU", "days": 7, "n": 3, "min": 19.5, "max": 21, "mean": 20.5, "mean_previous": 19.5, "n_previous": 2, "shift_pp": 1,
+      "sources": [
+        { "institute": "Forschungsgruppe Wahlen", "date": "2026-11-27", "value": 21 },
+        { "institute": "Forsa", "date": "2026-11-24", "value": 21 },
+        { "institute": "INSA", "date": "2026-11-24", "value": 19.5 } ] },
+    { "party": "BSW", "days": 7, "n": 1, "min": 4, "max": 4, "mean": 4, "mean_previous": 3, "n_previous": 1, "shift_pp": null,
+      "sources": [ { "institute": "INSA", "date": "2026-11-24", "value": 4 } ] }
+  ],
+  "note": "Trimmed: SPD, Grüne, FDP and Linke cards omitted here for length.",
+  "database_updated_at": "2026-11-27T08:38:23+01:00",
+  "source": "DAWUM (https://dawum.de), open database, ODC-ODbL",
+  "page": "https://orbstudio.org/api/v1/party-polls"
+}
